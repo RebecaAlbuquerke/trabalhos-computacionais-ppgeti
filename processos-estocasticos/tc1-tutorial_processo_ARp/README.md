@@ -7,13 +7,12 @@ Rebeca Albuquerque Cirilo — Matrícula 610806 — PPGETI/UFC
 
 ```text
 tc1-tutorial_processo_ARp/
-├── paper/   tc1_processo_ARp.tex, tc1_processo_ARp.pdf
+├── paper/   tc1_processos_estocasticos_Rebeca_Albuquerque.pdf
 ├── code/    tc1_processo_ARp.ipynb
 └── data/    x_treino.csv, x_teste.csv, resultados.json (gerados pelo notebook)
 ```
 
 ## Como executar
-
 * **Google Colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RebecaAlbuquerke/trabalhos-computacionais-ppgeti/blob/main/processos-estocasticos/tc1-tutorial_processo_ARp/code/tc1_processo_ARp.ipynb)
   Abra o notebook pelo botão acima e escolha *Runtime > Run all*.
 * **Localmente:** `cd code && python tc1_processo_ARp.py` (Python 3.9+, numpy, scipy, matplotlib, statsmodels).
@@ -58,7 +57,8 @@ Conforme a orientação do professor sobre o uso de IA nos TCs, informo abaixo a
 **2. Equações, tabelas e figuras**
 - Auxílio na criação das tabelas em LaTeX.
 - Sugestão de usar as figuras em PDF (vetorial) em vez de PNG no artigo, o que melhorou a qualidade das imagens.
-- As figuras de resultados são gráficos gerados pelo próprio código do notebook e não se basearam em figuras de outros artigos.
+
+Obs: As figuras de resultados são gráficos gerados pelo próprio código do notebook e não se basearam em figuras de outros artigos.
 
 **3. Bibliografia**
 - Auxílio na organização das referências bibliográficas em LaTeX.
