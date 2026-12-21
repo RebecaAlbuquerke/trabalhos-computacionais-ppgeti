@@ -15,11 +15,9 @@ tc1-tutorial_processo_ARp/
 ## Como executar
 * **Google Colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RebecaAlbuquerke/trabalhos-computacionais-ppgeti/blob/main/processos-estocasticos/tc1-tutorial_processo_ARp/code/tc1_processo_ARp.ipynb)
   Abra o notebook pelo botão acima e escolha *Runtime > Run all*.
-* **Localmente:** `cd code && python tc1_processo_ARp.py` (Python 3.9+, numpy, scipy, matplotlib, statsmodels).
+* **Localmente:** abra `code/tc1_processo_ARp.ipynb` no Jupyter (Python 3.9+, numpy, scipy, matplotlib, statsmodels).
 
 Nenhum arquivo precisa ser enviado: todos os dados são gerados pelo código com semente fixa (`SEED = 2026`).
-Ao rodar dentro de `code/`, as figuras vão para `paper/figs/` e os dados para `data/`.
-Em qualquer outra pasta (por exemplo, no Colab), elas vão para `./figs` e `./data`.
 O tempo de execução é de cerca de 10 s.
 
 ## Configuração e principais resultados
